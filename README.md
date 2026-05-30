@@ -74,4 +74,4 @@ A note or a code file that feels abstract where you expected specifics — that'
 
 ---
 
-*Maintained by Sophie Ren · building [matterengine.ai](https://matterengine.ai)*
+*Maintained by Sophie Ren)*
