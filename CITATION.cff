@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "agent-governance: A cognitive-architecture approach to making many agents trustworthy"
+message: "If you reference this work, please cite it as below."
+type: software
+authors:
+  - given-names: Sophie
+    family-names: Ren
+repository-code: "https://github.com/sophiejren/agent-governance"
+url: "https://github.com/sophiejren/agent-governance"
+keywords:
+  - agent governance
+  - ai agents
+  - llm
+  - ai safety
+  - multi-agent systems
+  - cognitive architecture
+  - human-in-the-loop
+license: MIT
+date-released: 2026-05-30
