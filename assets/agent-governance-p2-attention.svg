@@ -16,8 +16,8 @@
 
   <!-- header -->
   <text x="60" y="64" class="mono" font-size="13" fill="#b0392f" letter-spacing="3">COGNITIVE ARCHITECTURE / 001 · PAGE 2</text>
-  <text x="60" y="110" font-size="36" font-weight="bold" fill="#1a1a1a">Attention, explained like you're five.</text>
-  <text x="60" y="146" class="sans" font-size="16" fill="#555" font-style="italic">No hospital runs a full cardiac workup on a scraped knee. No AI system should either.</text>
+  <text x="60" y="110" font-size="36" font-weight="bold" fill="#1a1a1a">No cardiac workup for a scraped knee.</text>
+  <text x="60" y="146" class="sans" font-size="16" fill="#555" font-style="italic">An ER doesn't spend the same on every patient. Neither should a system of agents. Here's why — without jargon.</text>
   <line x1="60" y1="168" x2="940" y2="168" stroke="#1a1a1a" stroke-width="1.5"/>
 
   <!-- column headers -->
@@ -74,7 +74,7 @@
   <text x="560" y="612" class="mono" font-size="11" fill="#b0392f" letter-spacing="1">HIGH RISK — a filing that can't be wrong</text>
   <text x="560" y="640" class="sans" font-size="14" fill="#333">→ deep reasoning model</text>
   <text x="560" y="664" class="sans" font-size="14" fill="#333">→ adversarial debate (agents argue it)</text>
-  <text x="560" y="688" class="sans" font-size="14" fill="#333">→ extra audit rounds against the principle</text>
+  <text x="560" y="688" class="sans" font-size="14" fill="#333">→ judgment-level audit (a capable checker)</text>
   <text x="560" y="712" class="sans" font-size="14" fill="#333">→ then a human signs off</text>
   <text x="560" y="748" class="sans" font-size="13.5" fill="#777" font-style="italic">Here, spending the most is exactly right.</text>
 
@@ -103,6 +103,6 @@
   <text x="500" y="1158" font-size="16" fill="#1a1a1a" text-anchor="middle" font-style="italic">Getting this allocation right — not maxing it out — is the job. That's why it's a layer, not a setting.</text>
 
   <!-- footer -->
-  <text x="60" y="1230" class="mono" font-size="11" fill="#999" letter-spacing="1">If you can't explain it with a hospital, you don't understand it yet. — the Feynman test</text>
+  <text x="60" y="1230" class="mono" font-size="11" fill="#999" letter-spacing="1">If I can't explain it with a hospital, I don't understand it yet. — the Feynman test</text>
   <text x="940" y="1230" class="mono" font-size="11" fill="#999" text-anchor="end" letter-spacing="1">SOPHIE REN</text>
 </svg>
